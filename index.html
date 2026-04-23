@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designer Cake Studio | Premium Boutique Bakery</title>
+    <meta name="description" content="Designer Cake Studio - Premium boutique bakery in Rajkot offering 100% pure vegetarian, eggless handcrafted cakes.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">Designer Cake Studio</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#menu">The Menu</a></li>
+            <li><a href="#trust">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-btn" id="mobile-btn">
+            ☰
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Designer Cake Studio</h1>
+            <p>Handcrafted Purity in Every Layer</p>
+            <a href="#menu" class="btn btn-primary">View Menu</a>
+        </div>
+    </section>
+
+    <!-- The Story Section -->
+    <section id="story" class="story fade-in">
+        <div class="story-image">
+            <!-- Using the vanilla cake as a placeholder for the story -->
+            <img src="assets/vanilla.png" alt="Baker decorating a premium cake">
+        </div>
+        <div class="story-content">
+            <h2 class="section-title">The Story</h2>
+            <h3 class="section-subtitle">Crafting sweet memories in Rajkot</h3>
+            <p>Welcome to Designer Cake Studio, where passion meets pastry. As a professional home baker based in Rajkot, I am dedicated to the art of 100% pure vegetarian, eggless baking.</p>
+            <br>
+            <p>We believe that true luxury lies in purity and attention to detail. Every cake is "Made with Love", ensuring that each bite maintains perfect moisture, texture, and a heavenly taste that leaves you craving more.</p>
+            
+            <div class="badge-container">
+                <div class="badge">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    100% Pure Veg
+                </div>
+                <div class="badge">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    Eggless
+                </div>
+                <div class="badge">
+                    <svg viewBox="0 0 24 24"><path d="M16.5 3c-1.74 0-3.41.81-4.5 2.09C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.42 2 8.5c0 3.78 3.4 6.86 8.55 11.54L12 21.35l1.45-1.32C18.6 15.36 22 12.28 22 8.5 22 5.42 19.58 3 16.5 3zm-4.4 15.55l-.1.1-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5c2 0 3.5 1.5 3.5 3.5 0 2.89-3.14 5.74-7.9 10.05z"/></svg>
+                    Made with Love
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Menu Gallery -->
+    <section id="menu" class="menu">
+        <div class="text-center fade-in">
+            <h2 class="section-title">The Menu Gallery</h2>
+            <h3 class="section-subtitle">A symphony of flavors</h3>
+        </div>
+
+        <div class="menu-tabs fade-in">
+            <button class="tab-btn active" data-target="premium">Special Premium Cakes</button>
+            <button class="tab-btn" data-target="vanilla">Vanilla Collection</button>
+            <button class="tab-btn" data-target="chocolate">Chocolate Collection</button>
+            <button class="tab-btn" data-target="tea">Tea Time Cakes</button>
+            <button class="tab-btn" data-target="cupcake">Cup Cakes</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+            <!-- Premium Cakes -->
+            <div class="menu-item show" data-category="premium">
+                <div class="menu-item-img"><img src="assets/vancho.png" alt="Vancho Cake"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Vancho Cake</h4>
+                    <p class="menu-item-desc">Rich chocolate sponge with creamy vancho filling.</p>
+                </div>
+            </div>
+            <div class="menu-item show" data-category="premium">
+                <div class="menu-item-img"><img src="assets/vancho.png" alt="Spanish Delight Cake"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Spanish Delight Cake</h4>
+                    <p class="menu-item-desc">Decadent chocolate layers with a smooth & creamy delight.</p>
+                </div>
+            </div>
+            <div class="menu-item show" data-category="premium">
+                <div class="menu-item-img"><img src="assets/vancho.png" alt="Ferrero Rocher Cake"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Ferrero Rocher Cake</h4>
+                    <p class="menu-item-desc">Hazelnut chocolate cake topped with Ferrero Rocher.</p>
+                </div>
+            </div>
+            <div class="menu-item show" data-category="premium">
+                <div class="menu-item-img"><img src="assets/vanilla.png" alt="Raffaello Cake"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Raffaello Cake</h4>
+                    <p class="menu-item-desc">Coconut & white chocolate cake topped with Raffaello.</p>
+                </div>
+            </div>
+            <div class="menu-item show" data-category="premium">
+                <div class="menu-item-img"><img src="assets/vancho.png" alt="Coffee Caramel Cake"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Coffee Caramel Cake</h4>
+                    <p class="menu-item-desc">Moist coffee sponge with caramel drizzle & coffee cream.</p>
+                </div>
+            </div>
+            <div class="menu-item show" data-category="premium">
+                <div class="menu-item-img"><img src="assets/rasmalai.png" alt="Ras Malai Cake"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Ras Malai Cake</h4>
+                    <p class="menu-item-desc">Soft ras malai sponge with rich & creamy flavour.</p>
+                </div>
+            </div>
+            <div class="menu-item show" data-category="premium">
+                <div class="menu-item-img"><img src="assets/rasmalai.png" alt="Pistachio Kunafa Cake"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Pistachio Kunafa Cake</h4>
+                    <p class="menu-item-desc">Pistachio cake layered with kunafa & pistachio cream.</p>
+                </div>
+            </div>
+
+            <!-- Vanilla Collection -->
+            <div class="menu-item" data-category="vanilla">
+                <div class="menu-item-img"><img src="assets/vanilla.png" alt="Vanilla Assortment"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Classic Vanilla Pairings</h4>
+                    <p class="menu-item-desc">Vanilla paired with Pineapple, Strawberry, Chocolate, Butter scotch, Caramel, Biscoff, Mix Fruit Jam, and Fresh Fruit.</p>
+                </div>
+            </div>
+            <div class="menu-item" data-category="vanilla">
+                <div class="menu-item-img"><img src="assets/vanilla.png" alt="Special Delight"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Special Delight</h4>
+                    <p class="menu-item-desc">Vanilla Sponge with Choco Chips & Tutty Tutty Feeling.</p>
+                </div>
+            </div>
+
+            <!-- Chocolate Collection -->
+            <div class="menu-item" data-category="chocolate">
+                <div class="menu-item-img"><img src="assets/vancho.png" alt="Chocolate Assortment"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Signature Chocolate Pairings</h4>
+                    <p class="menu-item-desc">Chocolate paired with Vanilla, Chocolate, Butterscotch, Caramel, Strawberry, Truffle, Oreo, Kit Kat, and Nutella.</p>
+                </div>
+            </div>
+            <div class="menu-item" data-category="chocolate">
+                <div class="menu-item-img"><img src="assets/vancho.png" alt="Chocolate Special"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Chocolate Special</h4>
+                    <p class="menu-item-desc">Special Chocolate Spong in Choco Chips & Tutty Tutty & More Feeling.</p>
+                </div>
+            </div>
+
+            <!-- Tea Time Cakes -->
+            <div class="menu-item" data-category="tea">
+                <div class="menu-item-img"><img src="assets/vanilla.png" alt="Tea Time Assortment"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Morning & Evening Treats</h4>
+                    <p class="menu-item-desc">Vanilla Custard Tutty Tutty Cake, Vanilla Chocolate Marble Cake, Chocolate Choco Chips Cake, Cassata, Mava Cake, Mava Badam Cake, Rose Pistachio Cake, and Dates & Fig Chocolate Cake.</p>
+                </div>
+            </div>
+
+            <!-- Cup Cakes -->
+            <div class="menu-item" data-category="cupcake">
+                <div class="menu-item-img"><img src="assets/cupcakes.png" alt="Cupcakes"></div>
+                <div class="menu-item-content">
+                    <h4 class="menu-item-title">Gourmet Cupcakes</h4>
+                    <p class="menu-item-desc">Pack of Min. 10. Flavors: Classic Vanilla, Chocolate Fudge, Strawberry Delight, Cookies & Cream, Blueberry Delight, Mango Delight, Coffee Caramel, Rose Honey Bell, and Mava Badam.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section id="trust" class="trust fade-in">
+        <h2 class="section-title">Trusted by Rajkot</h2>
+        <h3 class="section-subtitle">What our family says</h3>
+
+        <div class="testimonials">
+            <div class="testimonial-card active">
+                <p class="testimonial-text">"The most incredible Ras Malai cake I've ever had! The moisture is unbelievable, and the fact that it's eggless makes it perfect for all our family events."</p>
+                <p class="testimonial-author">- Priya S.</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Designer Cake Studio's Pistachio Kunafa cake is a work of art. The packaging, the premium feel, and the taste are all 10/10. Highly recommend!"</p>
+                <p class="testimonial-author">- Rahul D.</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Their cupcakes are a hit at every birthday party. The Rose Honey Bell flavor is absolutely unique and divine."</p>
+                <p class="testimonial-author">- Anita M.</p>
+            </div>
+            <div class="slider-dots">
+                <div class="dot active" data-slide="0"></div>
+                <div class="dot" data-slide="1"></div>
+                <div class="dot" data-slide="2"></div>
+            </div>
+        </div>
+
+        <div class="instagram-grid">
+            <div class="insta-item">
+                <img src="assets/vancho.png" alt="Instagram post">
+                <div class="insta-overlay"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></div>
+            </div>
+            <div class="insta-item">
+                <img src="assets/rasmalai.png" alt="Instagram post">
+                <div class="insta-overlay"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></div>
+            </div>
+            <div class="insta-item">
+                <img src="assets/vanilla.png" alt="Instagram post">
+                <div class="insta-overlay"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></div>
+            </div>
+            <div class="insta-item">
+                <img src="assets/cupcakes.png" alt="Instagram post">
+                <div class="insta-overlay"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order & Contact Hub -->
+    <section id="contact" class="contact fade-in">
+        <div class="text-center">
+            <h2 class="section-title">Order & Contact</h2>
+            <h3 class="section-subtitle">Let's craft your dream cake</h3>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-card">
+                <div class="contact-icon">📍</div>
+                <h3>Pickup & Delivery</h3>
+                <p>Self-Delivery / Pickup available in <strong>Rajkot</strong>.</p>
+                <p class="text-sage" style="margin-top: 10px; font-weight: bold;">Note: Orders are accepted at least one day prior.</p>
+            </div>
+            
+            <div class="contact-card">
+                <div class="contact-icon">📱</div>
+                <h3>Get in Touch</h3>
+                <p>Ready to place an order or have a query?</p>
+                <h4 style="font-size: 1.5rem; margin: 15px 0; color: var(--color-gold);">+91 7984798858</h4>
+                <div class="contact-actions">
+                    <a href="tel:+917984798858" class="btn btn-outline">Call Now</a>
+                    <a href="https://wa.me/917984798858" target="_blank" class="btn btn-primary">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3 style="font-family: var(--font-heading); margin-bottom: 10px; font-size: 1.5rem; color: var(--color-gold);">Designer Cake Studio</h3>
+        <p>100% Pure Vegetarian & Eggless Handcrafted Cakes in Rajkot.</p>
+        <p style="margin-top: 20px;">© 2026 Designer Cake Studio. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
